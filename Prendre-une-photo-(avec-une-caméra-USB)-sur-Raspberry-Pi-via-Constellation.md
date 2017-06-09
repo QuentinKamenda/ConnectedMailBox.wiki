@@ -6,9 +6,9 @@
 La finalité de ce tutoriel est de réussir à utiliser une caméra USB connectée à une Raspberry Pi (elle même connectée à notre Constellation) pour prendre une photo. Dans notre projet de "Boîte aux lettres connectée' par exemple, la caméra servira à prendre une photo du contenu de la boîte lorsqu'un changement est détecté. 
 
 ## 2. Installation et mise en place:
-### a. Branchements préalables
+### a. Branchements et setup
 
-> > > > > > > _**(A compléter par Will & Benoît)**_
+Branché tout simplement la webcam en USB sur le Raspberry. Il vous faut en suite installer la bibliothèque servant a piloter cette webcam, pour cela allez dans le terminal et tapez la commande suivante "sudo apt-get install fswebcam".
 
 ### b. Installation des fichiers sur la Raspberry
 
