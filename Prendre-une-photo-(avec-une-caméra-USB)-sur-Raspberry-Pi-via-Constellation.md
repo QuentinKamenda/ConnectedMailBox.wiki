@@ -8,7 +8,7 @@ La finalité de ce tutoriel est de réussir à utiliser une caméra USB connect�
 ## 2. Installation et mise en place:
 ### a. Branchements et setup
 
-Branché tout simplement la webcam en USB sur le Raspberry. Il vous faut en suite installer la bibliothèque servant a piloter cette webcam, pour cela allez dans le terminal et tapez la commande suivante "sudo apt-get install fswebcam".
+Branchez tout simplement la webcam en USB sur le Raspberry. Il vous faut en suite installer la bibliothèque servant a piloter cette webcam, pour cela allez dans le terminal et tapez la commande suivante `sudo apt-get install fswebcam`.
 
 ### b. Installation des fichiers sur la Raspberry
 
