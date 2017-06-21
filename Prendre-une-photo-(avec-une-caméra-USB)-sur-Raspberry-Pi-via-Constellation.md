@@ -34,7 +34,7 @@ si pip n'est pas installé, il faut rentrer les deux commandes suivante dans le 
 `wget https://bootstrap.pypa.io/get-pip.py`
 `python get-pip.py`
 
-Il faut ensuite modifier deux paramètre dans les configurations du raspberry. Pour cela tapez la commande suivante dans le terminal `sudo raspi-config`. Il vaut ensuite naviguer jusqu'au menu `advanced options` et activer SPI ainsi que I2C puis relancer le raspberry.s
+Il faut ensuite modifier deux paramètre dans les configurations du raspberry. Pour cela tapez la commande suivante dans le terminal `sudo raspi-config`. Il vaut ensuite naviguer jusqu'au menu `advanced options` et activer SPI ainsi que I2C puis relancer le raspberry.
 
 ### c. Installation des Packages sur la Constellation
 
