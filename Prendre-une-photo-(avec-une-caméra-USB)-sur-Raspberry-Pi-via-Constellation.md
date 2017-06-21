@@ -10,7 +10,7 @@ La finalité de ce tutoriel est de réussir à utiliser une caméra USB connect�
 #### Camera USB
 
 Branchez tout simplement la webcam en USB sur le Raspberry. Il vous faut en suite installer la bibliothèque servant a piloter cette webcam, pour cela allez dans le terminal et tapez la commande suivante `sudo apt-get install fswebcam`.
-Si cela n'est pas déjà fait il faut créer 3 dossier l'un dans l'autre pour se retrouver avec le chemin d'accès suivant: `/home/pi/Documents/FileCamera/Photo/archive`
+Si cela n'est pas déjà fait il faut créer 3 dossiers l'un dans l'autre pour se retrouver avec le chemin d'accès suivant: `/home/pi/Documents/FileCamera/Photo/archive`
 Enfin il faut aller dans le menu des applications, aller dans `preferences` et `configuration du Raspberry Pi` puis ouvrir l'onglet Interfaces et activer Caméra et SSH. 
 
 > Il ne faut surtout pas supprimer les photos dans le dossier archive car cela pourrait crée des problèmes dans le fonctionnement du programme. 
@@ -20,7 +20,7 @@ Enfin il faut aller dans le menu des applications, aller dans `preferences` et `
 Tout d'abord il vous faut brancher la camera pi comme sur la photo ci-dessous. 
 ![](http://www.pihomeserver.fr/wp-content/uploads/2014/01/Raspberry-Pi-Camera-Branchement-2.jpg)
 
-Si cela n'est pas déjà fait il faut créer 3 dossier l'un dans l'autre pour se retrouver avec le chemin d'accès suivant `/home/pi/Documents/FileCamera/Photo/archive`
+Si cela n'est pas déjà fait il faut créer 3 dossiers l'un dans l'autre pour se retrouver avec le chemin d'accès suivant `/home/pi/Documents/FileCamera/Photo/archive`
 
 Enfin il faut aller dans le menu des applications, aller dans `preferences` et `configuration du Raspberry Pi` puis ouvrir l'onglet Interfaces et activer Caméra et SSH. 
 
