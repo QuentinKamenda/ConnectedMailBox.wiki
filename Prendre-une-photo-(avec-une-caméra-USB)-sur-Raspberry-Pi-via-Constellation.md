@@ -11,6 +11,7 @@ La finalité de ce tutoriel est de réussir à utiliser une caméra USB connect�
 
 Branchez tout simplement la webcam en USB sur le Raspberry. Il vous faut en suite installer la bibliothèque servant a piloter cette webcam, pour cela allez dans le terminal et tapez la commande suivante `sudo apt-get install fswebcam`.
 Si cela n'est pas déjà fait il faut créer 3 dossier l'un dans l'autre pour se retrouver avec le chemin d'accès suivant `/home/pi/Documents/FileCamera/Photo/archive`
+Enfin il faut aller dans le menu des applications, aller dans `preferences` et `configuration du Raspberry Pi` puis ouvrir l'onglet Interfaces et activer Caméra et SSH. 
 
 > Il ne faut surtout pas supprimer les photos dans le dossier archive car cela pourrait crée des problèmes dans le fonctionnement du programme. 
 
@@ -30,7 +31,8 @@ si pip n'est pas installé, il faut rentrer les deux commandes suivante dans le 
 `wget https://bootstrap.pypa.io/get-pip.py`
 `python get-pip.py`
 
-Il faut ensuite modifier deux paramètre dans les configurations du raspberry, pour cela tapez la commande suivante dans le terminal 'sudo raspi-config'. Il vaut naviguer jusqu'au menu `advanced options`
+Il faut ensuite modifier deux paramètre dans les configurations du raspberry. Pour cela tapez la commande suivante dans le terminal `sudo raspi-config`. Il vaut ensuite naviguer jusqu'au menu `advanced options` et activer SPI ainsi que I2C puis relancer le raspberry.s
+
 ### c. Installation des Packages sur la Constellation
 
 Le Package nécessaire pour utiliser la caméra sur Constellation est le package 'PackCamera'. 
