@@ -7,16 +7,20 @@ La finalité de ce tutoriel est de réussir à utiliser une caméra USB connect�
 
 ## 2. Installation et mise en place:
 ### a. Branchements et setup
+#### Camera USB
 
 Branchez tout simplement la webcam en USB sur le Raspberry. Il vous faut en suite installer la bibliothèque servant a piloter cette webcam, pour cela allez dans le terminal et tapez la commande suivante `sudo apt-get install fswebcam`.
+Si cela n'est pas déjà fait il faut créer 3 dossier l'un dans l'autre pour se retrouver avec le chemin d'accès suivant `/home/pi/Documents/FileCamera/Photo/archive`
 
-### b. Installation des fichiers sur la Raspberry
+> Il ne faut surtout pas supprimer les photos dans le dossier archive car cela pourrait crée des problèmes dans le fonctionnement du programme. 
 
-Dans un premier temps, il vous faut installer le dossier "FileCamera" (contenant les fichiers bash) directement dans le dossier "Documents" de la Raspberry.
+#### Camera Pi 
 
-Dans le dossier `/home/pi/Documents/FileCamera` vous devriez maintenant avoir le dossier `photo` et les fichiers `allume.sh`, `eteind.sh` et `camera.sh`.
+Tout d'abord il vous faut brancher la camera pi comme sur la photo ci-dessous. 
+![](https://www.google.fr/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjf6qul287UAhXJCBoKHR7nBMYQjRwIBw&url=http%3A%2F%2Fwww.pihomeserver.fr%2F2014%2F01%2F09%2Fraspberry-pi-home-server-installer-facilement-la-camera-raspberry-pi%2F&psig=AFQjCNEX2yEX_6yySMzLKavCJIj_L0l5bg&ust=1498126756341054)
 
-> C'est dans le dossier `photo` que la(les) photo(s) prise(s) seront enregistrées.
+Branchez tout simplement la webcam en USB sur le Raspberry. Il vous faut en suite installer la bibliothèque servant a piloter cette webcam, pour cela allez dans le terminal et tapez la commande suivante `sudo apt-get install fswebcam`.
+Si cela n'est pas déjà fait il faut créer 3 dossier l'un dans l'autre pour se retrouver avec le chemin d'accès suivant `/home/pi/Documents/FileCamera/Photo/archive`
 
 ### c. Installation des Packages sur la Constellation
 
