@@ -1,5 +1,5 @@
 
-# #Sommaire :
+# Sommaire :
 ## -Installer la Raspberry et la connecter à constellation	
 ## -Le module balance hx711
 ## -Package python
@@ -279,11 +279,18 @@ Notez que la variable intervalle, qui détermine l’intervalle de temps entre d
     <Setting name="intervalle" type="Int32" isRequired ="true" description="Intervalle entre deux lecture de masse en millisecondes" defaultValue="500"></Setting>
 ```
 Cette ligne est à ajouter dans la balise :   <Settings> …  </Settings>
+
 Vous pouvez ajouter des informations complémentaires :
+
 name=le nom de l’information qui vous sera demandé au déploiement du package.
+
 type =informe sur le type de la variable.
-isRequired = true : cette information indique que la variable doit nécessairement se voir attribuée une valeur, le package ne peut pas être installé dans le cas contraire (cela affichera un petit message d’erreur en rouge) 
+
+isRequired = true : cette information indique que la variable doit nécessairement se voir attribuée une valeur, le package 
+ne peut pas être installé dans le cas contraire (cela affichera un petit message d’erreur en rouge) 
+
 description = affiche de informations supplémentaires
+
 defaultValue = La valeur par défaut, elle s’affichera en grisée au moment de choisir la valeur de l’intervalle.
 
 
