@@ -40,4 +40,8 @@ Nous avons plus qu’à brancher la sortie 5v sur la pin 2, la masse sur la pin 
 ![](http://webofthings.org/wp-content/uploads/2016/10/pi-gpio.png)
 
 
+Et cela vous donnera un circuit de ce style-ci : https://www.dropbox.com/s/y51oh40voo7cl61/photo%20du%20montage.jpg?dl=0
+Il vous restera plus qu'à faire une jolie carte proprement pour que cela ne fasse pas moche dans votre boite aux lettres.
+
+
 ENJOY 
