@@ -1,19 +1,19 @@
 
-#Sommaire :
+# #Sommaire :
 ## -Installer la Raspberry et la connecter à constellation	
 ## -Le module balance hx711
 ## -Package python
 
 
-#Installer  la Raspberry  et la connecter à constellation : 
+### Installer  la Raspberry  et la connecter à constellation : 
 
 
 Télécharger Raspbian sur le site Raspberry 
 Une fois Raspbian lancé et vous êtes avec l’interface graphique du compte « pi »
 Lancer ces lignes de codes pour mettre à jour votre  Rasbian
 
-sudo apt-get update
-sudo apt-get install rpi-update
+`sudo apt-get update`
+`sudo apt-get install rpi-update`
 
 
 Suivre le tutoriel suivant : https://developer.myconstellation.io/getting-started/ajouter-des-sentinelles/
@@ -24,9 +24,9 @@ Les informations sur les adresses IP de votre poste sur ce réseau s’affiche, 
 Soit dans le cas présent : http://192.168.0.11:8088/
 
  
-Notez que cette adresse change chaque fois que vous changez de réseau, si c’est votre cas, il vous faudra donc réinstaller la sentinelle.
+Notez que cette adresse change chaque fois que vous changez de réseau, si c’est votre cas, il vous faudra donc réinstaller la sentine#lle.
 
-#Le module Hx711:
+## Le module Hx711:
 
 Il s’agit d’une cellule de pesage de 0 à 3kg ainsi que d’une carte hx711 : c’est un amplificateur convertisseur digital 24 bits.
 
@@ -49,6 +49,8 @@ Ils peuvent être vendus sous la forme suivante, où le plateau supérieur est c
 Le tutoriel se base sur ce montage (le plateau supérieur peut être remplacé, selon l’utilisation du module dans votre projet).
  
 Nous utilisons une Raspberry pi 2 modèle B+, les branchements changent en fonction du modèle. Prenez soin de vérifier l’emplacement des broches de votre modèle Raspberry. 
+
+## Création du Package Python
 Voici le code du package installé sur la sentinelle. Il se base sur un code python récupéré sur ce lien :
 https://github.com/ggurov/hx711 faisant fonctionner la balance depuis la Raspberry en python.
 
