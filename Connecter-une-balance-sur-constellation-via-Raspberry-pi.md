@@ -21,7 +21,8 @@ Lancer les lignes de codes suivantes pour mettre à jour votre  Rasbian.
 Suivre le tutoriel suivant : https://developer.myconstellation.io/getting-started/ajouter-des-sentinelles/
 
 NB : pour se connecter à une constellation en WI-FI, il est demandé l’URI du serveur. Elle correspond à l’adresse : http://votreAdresseIP:8088/
-Pour récupérer votre adresse IP, ouvrez l’invite de commande windows, tapez « ipconfig », puis entrez : https://www.dropbox.com/s/8yinv2pprun9799/ipconfig.bmp?dl=0
+Pour récupérer votre adresse IP, ouvrez l’invite de commande windows, tapez « ipconfig », puis entrez : 
+L'invite de commande retourne les informations suivantes: https://www.dropbox.com/s/8yinv2pprun9799/ipconfig.bmp?dl=0
 Les informations sur les adresses IP de votre poste sur ce réseau s’affiche, vous devrez utiliser l’adresse IPv4.
 Soit dans le cas présent : http://192.168.0.11:8088/
 
