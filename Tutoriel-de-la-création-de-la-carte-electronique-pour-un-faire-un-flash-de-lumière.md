@@ -1,7 +1,10 @@
 ## > PREREQUIS 
 •	4 LEDs Blanches alimenté en 3.3v
+
 •	Un transistor BC547
+
 •	4 Résistances de 67 Ohms
+
 •	1 Résistances de 2.7 KOhms
 
 Toute autre matériel utilisé, engendra à faire de nouveaux calculs expliqué ci-dessous.
