@@ -1,6 +1,6 @@
 ## > PREREQUIS 
 •	4 LEDs Blanches alimenté en 3.3v
-•	Un transistor BC547 B
+•	Un transistor BC547
 •	4 Résistances de 67 Ohms
 •	1 Résistances de 2.7 KOhms
 
@@ -11,7 +11,7 @@ Toute autre matériel utilisé, engendra à faire de nouveaux calculs expliqué 
 Nous allons donc faire un flash pour une bonne prise de photo de notre camera. En effet, dans une boite aux lettres, il fait plutôt sombre et y ajouter un peu de lumière pendant la prise d’une photo ne sera pas de trop.
 Nous allons donc faire un circuit de ce style-là :   
 
-![](https://www.dropbox.com/s/153d9qvdehxhxiq/schema%20electrique.JPG?dl=0)
+https://www.dropbox.com/s/153d9qvdehxhxiq/schema%20electrique.JPG?dl=0
 
 La Raspberry sur la GPIO 2 peut fournir au maximum 5V avec un ampérage assez élevé pour alimenter nos LEDs alors que les autres GPIO d’une Raspberry fournissent un courant de 3.3v et sont très limités en ampérage… Cela est donc à éviter.
 Dans notre cas, nous avons pris 4 LED blanches qui consomme un courant de 3.3V, nous les avons donc mis en dérivation pour pouvoir toutes les allumés avec une luminosité convenable.
@@ -23,7 +23,7 @@ Il va valoir découvrir le « Beta » de votre transistor ou sous son autre nom 
 Une fois que vous le visualisez sur la datasheet, prenez le pire des cas donc le nombre le plus grand.
 Bon commençons les calculs 
 
-![](https://www.dropbox.com/s/pjwt1q29dus3c1y/explication%20transistor.JPG?dl=0)
+https://www.dropbox.com/s/pjwt1q29dus3c1y/explication%20transistor.JPG?dl=0
 
 Ucommande dans notre cas est 3.3v.
 Uchute est 0.6v ce qui est la consommation  en courant du transistor en moyenne.
