@@ -22,16 +22,16 @@ Passons maintenant au squelette de la page:
 La partie `head` contient le code fonctionnel de la page. C'est là qu'on y importe les bibliothèques et scripts utiles à l'execution de la page.
 
 Les liens et scripts déjà présents permettent la connexion à la constellation, aux codes JQuery et à Bootstrap (permettant d'avoir un affichage adaptatif et nettement plus ergonomique que la version de base). On y définit également l'encodage (ici l'UTF-8). 
-```ruby
+```html
 <!DOCTYPE html>
 
 <html xmlns="http://www.w3.org/1999/xhtml" ng-app="MyDemoApp">
 ```
-```ruby
+```html
 <head>
     <title>Boîte aux lettres connectée</title>
 ```
-```ruby	
+```html
 <!-- Bibliothèques à importer>	</!-->
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css" integrity="sha384-rwoIResjU2yc3z8GV/NPeZWAv56rSmLldC3R/AZzGRnGxQQKnKkoFVhFQhNUwEyJ" crossorigin="anonymous">
@@ -44,11 +44,11 @@ Les liens et scripts déjà présents permettent la connexion à la constellatio
     <script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/2.1.11/jquery.mixitup.min.js"></script>
 ```
-```ruby
+```html
 <!-- Déclaration de l'encodage>	</!-->	
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
 ```   
-```ruby
+```html
 <script>
 /* On code ici en AngularJS */
 </script		
@@ -69,7 +69,7 @@ La partie JavaScript est destinée à contenir les scripts nécessaires à l’e
 C'est notamment dans cette partie que la page va se connecter à contellation:
 
 On crée une varible servant à stocker l'IP du serveur où est hébergée la constellation. Remplacer l'IP par `window.location.origin` permettra de récupérer automatiquement l'adresse du serveur en passant par le site.
-```ruby
+```javascript
 var serveur = 192.28.10.2;
 ```				
 On se crée un client pour nous connecter à la Constellation en question:
@@ -77,7 +77,7 @@ On se crée un client pour nous connecter à la Constellation en question:
 > Il vous aura fallu, au préalable, créer un Credential dans le Credentil repository sur la page constellation de votre serveur. Nous prenons par exemple comme clé: User, 123.
 
 ((screen de la constellation))
-```ruby	
+```javascript
         var myDemoApp = angular.module('MyDemoApp', ['ngConstellation']);
         myDemoApp.controller('MyController', ['$scope',  'constellationConsumer', function ($scope, constellation) {
 	
@@ -87,65 +87,63 @@ On se crée un client pour nous connecter à la Constellation en question:
         }
 ```
 Et on s'y connecte:
-```ruby
+```javascript
 		constellation.connect();
 ```
 Pour effectuer quelques actions en lien avec la Constellation , il faut écrire juste à la suite de  
 `InitializeClient`, par exemple on écrit juste que nous sommes connectés dans la console:
-```ruby
+```javascript
 constellation.onConnectionStateChanged(function (change) {
-			if (change.newState === $.signalR.connectionState.connected) {
-					// Code tant qu'on est connecté à la constellation.
+	if (change.newState === $.signalR.connectionState.connected) {
+			// Code tant qu'on est connecté à la constellation.
 			
-				console.log("Je suis connecté");
-				$scope.Isconnected = true;
-}
-else {
-					// Code si on n'est pas connecté à la constellation.
+		console.log("Je suis connecté");
+		$scope.Isconnected = true;
+        }
+        else {
+			// Code si on n'est pas connecté à la constellation.
 					
-				console.log("Je ne suis pas connecté");
-				$scope.Isconnected = false;
-			}
-			$scope.$apply();
+		console.log("Je ne suis pas connecté");
+		$scope.Isconnected = false;
+	}
+	$scope.$apply();
 ```
 Nous avons maintenant la possibilité de communiquer pleinement avec notre constellation. Pourquoi pas, par exemple, s'abonner à un State Object:
 Nous créons une variable de stockage:
-```ruby				
-		$scope.bal = {};
+```javascript			
+$scope.bal = {};
 ```
 Et nous abonnons au State Object (le code pour chaque State Object est disponible sur la Page développeur de Constellation:
 
 ((screen constellation </>))
 
-```ruby
-constellation.registerStateObjectLink("*", "BalancePackage", "Balance", "*", function (so) 		// S'abonne au State Object "Balance" du package "BalancePackage".
-				{
-					$scope.$apply(function() {
-						$scope.bal = so;
-					});
-				});
+```javascript
+constellation.registerStateObjectLink("*", "BalancePackage", "Balance", "*", function (so) {
+		$scope.$apply(function() {
+			$scope.bal = so;
+		});
+	});
 ```
 De même maintenant nous pouvons invoquer des Messages Callbacks (le code est lui aussi disponible sur la page Constellation de votre serveur:) Il s'agit d'une fonction qui sera appelée lors d'un clic sur un bouton (à définir plus tard dans le html, vous verrez).
-```ruby
 ((screen Constellation </>))
-			
-		$scope.takePhoto = function () {	
-				// Message CallBack "TakePhoto"
-			constellation.sendMessage({ Scope: 'Package', Args: ['PackCamera'] }, 'TakePhoto', {});
-		}
+```javascript	
+$scope.takePhoto = function () {	
+		// Message CallBack "TakePhoto"
+	constellation.sendMessage({ Scope: 'Package', Args: ['PackCamera'] }, 'TakePhoto', {});
+}
 ```
 ## Partie html:
 
 Je ne vais ici pas détailler chaque ligne de code. Chaque élément est trouvable sur le site de bootstrap: http://getbootstrap.com/components/.
 Vous pouvez user (et abuser) de chaque élément comme vous désirez.
 
-```ruby
+```html
 <body ng-controller="MyController" onload="$archives();">
 ```
 
 
 Pour avoir la bannière de connexion en haut de la page:
-```ruby
+```html
 <!-- Alerte: Etat de connexion> 
 	<div ng-show=!Isconnected>
 		<div class="alert alert-danger" role="alert">
@@ -174,7 +172,7 @@ Pour avoir la bannière de connexion en haut de la page:
 		</div>
 	</div>	
 ```
-```ruby	
+```html
 <!-- Bouton du menu déroulant pour le choix de page> </!-->	
 <div class="dropdown">
   <button class="btn btn-info dropdown-toggle" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
@@ -187,29 +185,27 @@ Pour avoir la bannière de connexion en haut de la page:
 </div>
 ```
 Pour utiliser le menu déroulant, il vous faut ajouter les fonctions suivantes dans le script:
-```ruby
+```javascript
 $scope.current = "0";			// Variable correspondant à la page en cours.
 ```
-```		
-<!-- Gestion des pages en cours> </!-->		 
-		$scope.acceuil = function (){
-			$scope.current = "0";
-			$scope.$apply;
-		}
-		$scope.controle = function (){
-			$scope.current = "1";
-			$scope.$apply;
-		}
-		$scope.archives = function (){
-			$scope.current = "2";
-			$scope.$apply;
-		}
-        }]);
+```javascript			 
+$scope.acceuil = function (){
+	$scope.current = "0";
+	$scope.$apply;
+}
+$scope.controle = function (){
+	$scope.current = "1";
+	$scope.$apply;
+}
+$scope.archives = function (){
+	$scope.current = "2";
+	$scope.$apply;
+}
 ```
 
 
 Si vous désirez utiliser une page de login, en voici un exemple. Il s'agit juste de l'affichage, la fonction de connexion n'est pas implémentée:
-```ruby	
+```html
 <!-- Login Page> 
 	<div class="well">
 		<h1>Page de connexion</h1>
@@ -247,7 +243,7 @@ Si vous désirez utiliser une page de login, en voici un exemple. Il s'agit just
 </!-->	
 ```
 La dernière photo s'affiche qu'elle que soit la page:
-```ruby	
+```html
 <!-- Cadre photo de la dernière> </!-->	
 	<div class="album text-muted">
 		<div class="container">
@@ -268,7 +264,7 @@ La dernière photo s'affiche qu'elle que soit la page:
 	<br></br>	
 ```
 Les State Objects et les Messages Callbacks s'affichent sur la partie contrôle:
-```ruby
+```html
 <!-- Affichage des StateObjects> </!-->		
 <div class="panel" ng-hide="'Isconnected === false" ng_show="current === '1'">
 	<div class="panel panel-info" >
@@ -298,7 +294,7 @@ Les State Objects et les Messages Callbacks s'affichent sur la partie contrôle:
 		</div>
 	</div>
 ```
-```ruby
+```html
 <!-- Bouton de Message Callback "TakePhoto"> </!-->	
 	<div class="panel panel-info" ng-hide="Isconnected === false" ng_show="current === '1'">
 		<div class="panel-heading"><h3>Message Callbacks</h3></div>
@@ -314,7 +310,7 @@ Les State Objects et les Messages Callbacks s'affichent sur la partie contrôle:
 </div>	
 ```	
 Pour pouvoir cliquer sur une photo pour l'agrandir, on crée un modal qui n’apparaîtra que lors d'un clic:
-	
+```html	
 <!-- Modal Pop Up> </!-->	
 	<div class="modal fade" id="enlargeImageModal" tabindex="-1" role="dialog" aria-labelledby="enlargeImageModal" aria-hidden="true">
 		<div class="modal-dialog modal-lg" role="document">
@@ -325,18 +321,18 @@ Pour pouvoir cliquer sur une photo pour l'agrandir, on crée un modal qui n’ap
 		  </div>
 		</div>
 	</div>
-
+```
 Il faudra cependant rajouter la fonction JS suivante:
-```ruby
-		$(function() {
-				$('img').on('click', function() {
-					$('.enlargeImageModalSource').attr('src', $(this).attr('src'));
-					$('#enlargeImageModal').modal('show');
-				});
+```javascript
+$(function() {
+		$('img').on('click', function() {
+			$('.enlargeImageModalSource').attr('src', $(this).attr('src'));
+			$('#enlargeImageModal').modal('show');
 		});
+});
 ```
 Et, petit bonus, pour avoir le curseur zoom au survol d'un photo, on rajoute un peu de CSS:
-```ruby
+```html
 	<style>
 	img {
 		cursor: zoom-in;
@@ -344,7 +340,7 @@ Et, petit bonus, pour avoir le curseur zoom au survol d'un photo, on rajoute un 
 	</style>
 ```
 Enfin l'album photo des archives. Chaque photo est également cliquable pour l'agrandir:
-```ruby
+```html
 <!-- Album Photo> <!-->
 <div class="panel" ng_show="current === '2'">
 	<div class="album text-muted">
