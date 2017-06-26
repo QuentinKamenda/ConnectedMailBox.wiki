@@ -3,6 +3,8 @@
 ### -Installer la Raspberry et la connecter à constellation	
 ### -Le module balance hx711
 ### -Package python
+***
+
 
 
 ## Installer  la Raspberry  et la connecter à constellation : 
@@ -28,27 +30,18 @@ Notez que cette adresse change chaque fois que vous changez de réseau, si c’e
 
 ## Le module Hx711:
 
-Il s’agit d’une cellule de pesage de 0 à 3kg ainsi que d’une carte hx711 : c’est un amplificateur convertisseur digital 24 bits.
-
-
-
-
-
-
-
-
-
-
-
+Il s’agit d’une cellule de pesage de 0 à 3kg ainsi que d’une carte hx711 : c’est un amplificateur convertisseur digital 24 bits, dont voici la photo: https://www.dropbox.com/s/2okzli7004obryk/Module%20hx711.jpg?dl=0
 
 Ils peuvent être vendus sous la forme suivante, où le plateau supérieur est celui sur lequel la masse est mesurée :
 
-*photo*
-
+https://www.dropbox.com/s/g8wa797rvqku1es/balance%20et%20hx711%20mont%C3%A9s.bmp?dl=0
 
 Le tutoriel se base sur ce montage (le plateau supérieur peut être remplacé, selon l’utilisation du module dans votre projet).
- 
-Nous utilisons une Raspberry pi 2 modèle B+, les branchements changent en fonction du modèle. Prenez soin de vérifier l’emplacement des broches de votre modèle Raspberry. 
+Branchements:
+
+https://www.dropbox.com/s/se8i0qpxdpb95e5/Branchements%20hx711.jpg?dl=0
+
+Nous utilisons une Raspberry pi 2 modèle B+, les branchements changent en fonction du modèle. Prenez soin de vérifier l’emplacement des broches de votre modèle Raspberry.
 
 ## Création du Package Python
 Voici le code du package installé sur la sentinelle. Il se base sur un code python récupéré sur ce lien :
