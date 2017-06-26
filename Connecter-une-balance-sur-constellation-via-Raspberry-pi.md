@@ -10,9 +10,9 @@
 ## Installer  la Raspberry  et la connecter à constellation : 
 
 
-Télécharger Raspbian sur le site Raspberry 
-Une fois Raspbian lancé et vous êtes avec l’interface graphique du compte « pi »
-Lancer ces lignes de codes pour mettre à jour votre  Rasbian
+Télécharger Raspbian sur le site Raspberry.
+Une fois Raspbian lancé, ouvrir l’interface graphique du compte « pi ».
+Lancer les lignes de codes suivantes pour mettre à jour votre  Rasbian.
 
 `sudo apt-get update`
 `sudo apt-get install rpi-update`
@@ -20,7 +20,7 @@ Lancer ces lignes de codes pour mettre à jour votre  Rasbian
 
 Suivre le tutoriel suivant : https://developer.myconstellation.io/getting-started/ajouter-des-sentinelles/
 
-NB : pour se connecter à une constellation en WI-FI, il est demandé l’URI du serveur. Elle correspond à l’adresse : http://<votreAdresseIP>:8088/
+NB : pour se connecter à une constellation en WI-FI, il est demandé l’URI du serveur. Elle correspond à l’adresse : http://votreAdresseIP:8088/
 Pour récupérer votre adresse IP, ouvrez l’invite de commande windows, et tapez « ipconfig », puis entrez :
 Les informations sur les adresses IP de votre poste sur ce réseau s’affiche, vous devrez utiliser l’adresse IPv4.
 Soit dans le cas présent : http://192.168.0.11:8088/
