@@ -29,9 +29,11 @@ Bon commençons les calculs
 https://www.dropbox.com/s/pjwt1q29dus3c1y/explication%20transistor.JPG?dl=0
 
 Ucommande dans notre cas est 3.3v.
+
 Uchute est 0.6v ce qui est la consommation  en courant du transistor en moyenne.
 
 Schéma fait par : https://wiki.mdl29.net/lib/exe/fetch.php?media=elec:cours_transistor.pdf
+
 La valeur de la résistance trouvée n’est pas encore la résistance recommandée. En effet, le Gain prit est un gain dans le pire des cas et en plus notre transistor n’est pas en mode « interrupteur » car il n’est pas saturé.  Et cela à une très forte influence sur l’intensité des LEDs car cela limite l’intensité.
 Ce que je vous conseille donc c’est de divisé cette résistance entre 2 et 5 et de visualiser dans quel cas, la luminosité est suffisante.
 Voilà, vous avez tous les éléments pour crée ce circuit sur votre breadbord.
