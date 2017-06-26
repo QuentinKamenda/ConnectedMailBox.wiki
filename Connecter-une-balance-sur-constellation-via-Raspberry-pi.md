@@ -1,11 +1,11 @@
 
-# Sommaire :
-## -Installer la Raspberry et la connecter à constellation	
-## -Le module balance hx711
-## -Package python
+## Sommaire :
+### -Installer la Raspberry et la connecter à constellation	
+### -Le module balance hx711
+### -Package python
 
 
-### Installer  la Raspberry  et la connecter à constellation : 
+## Installer  la Raspberry  et la connecter à constellation : 
 
 
 Télécharger Raspbian sur le site Raspberry 
@@ -282,15 +282,15 @@ Cette ligne est à ajouter dans la balise :   <Settings> …  </Settings>
 
 Vous pouvez ajouter des informations complémentaires :
 
-name=le nom de l’information qui vous sera demandé au déploiement du package.
+`name`=le nom de l’information qui vous sera demandé au déploiement du package.
 
-type =informe sur le type de la variable.
+`type` =informe sur le type de la variable.
 
-isRequired = true : cette information indique que la variable doit nécessairement se voir attribuée une valeur, le package 
+`isRequired` = true : cette information indique que la variable doit nécessairement se voir attribuée une valeur, le package 
 ne peut pas être installé dans le cas contraire (cela affichera un petit message d’erreur en rouge) 
 
-description = affiche de informations supplémentaires
+`description` = affiche de informations supplémentaires
 
-defaultValue = La valeur par défaut, elle s’affichera en grisée au moment de choisir la valeur de l’intervalle.
+`defaultValue` = La valeur par défaut, elle s’affichera en grisée au moment de choisir la valeur de l’intervalle.
 
 
