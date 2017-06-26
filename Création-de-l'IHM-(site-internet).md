@@ -172,6 +172,8 @@ Pour avoir la bannière de connexion en haut de la page:
 		</div>
 	</div>	
 ```
+Pour le choix des pages, on opte pour un menu déroulent:
+
 ```html
 <!-- Bouton du menu déroulant pour le choix de page> </!-->	
 <div class="dropdown">
