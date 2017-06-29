@@ -20,5 +20,5 @@ Pour ce qui est de l’adresse URL de votre serveur si vous avez créé un serve
 -	Connecté votre Raspberry en WIFI au même point d’accès que votre serveur PC
 -	Ouvrez l’invite de commande sur votre serveur 
 -	Taper « ipconfig »
--	Rentrer dans votre Raspberry l’URL : http://<IP du serveur>:8088
+-	Rentrer dans votre Raspberry l’URL : http://"IP du serveur":8088
 
