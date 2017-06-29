@@ -1,9 +1,9 @@
 ## > PREREQUIS 
-•	4 LEDs Blanches alimenté en 3.3v
+•	2 LEDs Blanches alimenté en 3.3v
 
 •	Un transistor BC547
 
-•	4 Résistances de 67 Ohms
+•	2 Résistances de 67 Ohms
 
 •	1 Résistances de 2.7 KOhms
 
@@ -14,7 +14,7 @@ Toute autre matériel utilisé, engendra à faire de nouveaux calculs expliqué 
 Nous allons donc faire un flash pour une bonne prise de photo de notre camera. En effet, dans une boite aux lettres, il fait plutôt sombre et y ajouter un peu de lumière pendant la prise d’une photo ne sera pas de trop.
 Nous allons donc faire un circuit de ce style-là :   
 
-https://www.dropbox.com/s/153d9qvdehxhxiq/schema%20electrique.JPG?dl=0
+https://www.dropbox.com/s/7lekiw3g9th8m08/sch%C3%A9ma%20des%20LEDs.JPG?dl=0
 
 La Raspberry sur la GPIO 2 peut fournir au maximum 5V avec un ampérage assez élevé pour alimenter nos LEDs alors que les autres GPIO d’une Raspberry fournissent un courant de 3.3v et sont très limités en ampérage… Cela est donc à éviter.
 Dans notre cas, nous avons pris 4 LED blanches qui consomme un courant de 3.3V, nous les avons donc mis en dérivation pour pouvoir toutes les allumés avec une luminosité convenable.
