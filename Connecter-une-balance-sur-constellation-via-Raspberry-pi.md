@@ -272,8 +272,10 @@ Notez que la variable intervalle, qui détermine l’intervalle de temps entre d
 ```xml
     <Setting name="intervalle" type="Int32" isRequired ="true" description="Intervalle entre deux lecture de masse en millisecondes" defaultValue="500"></Setting>
 ```
-Cette ligne est à ajouter dans la balise :   <Settings />
-
+Cette ligne est à ajouter dans la balise :   
+```xml
+<Settings />
+```
 Vous pouvez ajouter des informations complémentaires :
 
 `name`=le nom de l’information qui vous sera demandé au déploiement du package.
